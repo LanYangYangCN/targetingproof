@@ -1,0 +1,6 @@
+{
+  "flag": "promo",
+  "attributes": { "plan": ["free", "pro"] },
+  "variants": ["off", "on"],
+  "rules": [{ "id": "pro", "when": { "plan": ["pro"] }, "variant": "on" }]
+}

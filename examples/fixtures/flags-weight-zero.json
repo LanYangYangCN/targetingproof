@@ -1,0 +1,16 @@
+{
+  "flag": "w0",
+  "attributes": { "plan": ["free"] },
+  "variants": ["off", "on"],
+  "default": "off",
+  "rules": [
+    {
+      "id": "r",
+      "when": {},
+      "rollout": [
+        { "variant": "off", "weight": 100 },
+        { "variant": "on", "weight": 0 }
+      ]
+    }
+  ]
+}

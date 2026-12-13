@@ -1,0 +1,7 @@
+{
+  "flag": "geo",
+  "attributes": { "country": ["CN"] },
+  "variants": ["off", "on"],
+  "default": "off",
+  "rules": [{ "id": "fr", "when": { "country": ["FR"] }, "variant": "on" }]
+}

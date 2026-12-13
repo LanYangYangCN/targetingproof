@@ -1,0 +1,15 @@
+{
+  "flag": "checkout-v2",
+  "attributes": {
+    "country": ["CN", "US"],
+    "plan": ["free", "pro", "internal"]
+  },
+  "variants": ["off", "on", "beta"],
+  "default": "off",
+  "rules": [
+    { "id": "internal", "when": { "plan": ["internal"] }, "variant": "beta" },
+    { "id": "cn", "when": { "country": ["CN"] }, "variant": "on" },
+    { "id": "pro", "when": { "plan": ["pro"] }, "variant": "on" },
+    { "id": "internal-again", "when": { "plan": ["internal"] }, "variant": "off" }
+  ]
+}

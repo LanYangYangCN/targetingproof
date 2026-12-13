@@ -1,0 +1,41 @@
+{
+  "flags": [
+    {
+      "flag": "exp-a",
+      "salt": "shared-salt",
+      "buckets": 1000,
+      "attributes": { "plan": ["free", "pro"] },
+      "variants": ["off", "on"],
+      "default": "off",
+      "rules": [
+        {
+          "id": "ramp",
+          "when": {},
+          "rollout": [
+            { "variant": "off", "weight": 90 },
+            { "variant": "on", "weight": 10 }
+          ]
+        }
+      ]
+    },
+    {
+      "flag": "exp-b",
+      "salt": "shared-salt",
+      "buckets": 1000,
+      "attributes": { "plan": ["free", "pro"] },
+      "variants": ["off", "on"],
+      "default": "off",
+      "rules": [
+        {
+          "id": "ramp",
+          "when": {},
+          "rollout": [
+            { "variant": "off", "weight": 50 },
+            { "variant": "on", "weight": 50 }
+          ]
+        }
+      ]
+    }
+  ],
+  "layers": [{ "name": "checkout", "flags": ["exp-a", "exp-b"] }]
+}

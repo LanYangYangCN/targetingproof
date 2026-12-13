@@ -1,0 +1,7 @@
+{
+  "flag": "search-v3",
+  "attributes": { "country": ["CN"] },
+  "variants": ["off", "on", "beta"],
+  "default": "off",
+  "rules": [{ "id": "cn", "when": { "country": ["CN"] }, "variant": "gamma" }]
+}

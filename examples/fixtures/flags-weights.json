@@ -1,0 +1,18 @@
+{
+  "flag": "billing-v2",
+  "buckets": 1000,
+  "attributes": { "plan": ["free", "pro"] },
+  "variants": ["off", "on", "beta"],
+  "default": "off",
+  "rules": [
+    {
+      "id": "split",
+      "when": {},
+      "rollout": [
+        { "variant": "off", "weight": 33.33 },
+        { "variant": "on", "weight": 33.33 },
+        { "variant": "beta", "weight": 33.33 }
+      ]
+    }
+  ]
+}

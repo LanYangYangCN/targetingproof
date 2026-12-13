@@ -1,0 +1,40 @@
+{
+  "flags": [
+    {
+      "flag": "pricing-v3",
+      "buckets": 100,
+      "attributes": { "plan": ["free", "pro"] },
+      "variants": ["off", "on"],
+      "default": "off",
+      "rules": [
+        {
+          "id": "even-split",
+          "when": {},
+          "rollout": [
+            { "variant": "on", "from": 0, "to": 25 },
+            { "variant": "off", "from": 25, "to": 50 },
+            { "variant": "on", "from": 50, "to": 75 },
+            { "variant": "off", "from": 75, "to": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "flag": "search-v2",
+      "buckets": 100,
+      "attributes": { "plan": ["free", "pro"] },
+      "variants": ["off", "on"],
+      "default": "off",
+      "rules": [
+        {
+          "id": "gap",
+          "when": {},
+          "rollout": [
+            { "variant": "on", "from": 0, "to": 40 },
+            { "variant": "off", "from": 50, "to": 100 }
+          ]
+        }
+      ]
+    }
+  ]
+}

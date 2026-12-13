@@ -1,0 +1,19 @@
+{
+  "flag": "checkout-v2",
+  "attributes": {
+    "country": ["CN", "US"],
+    "plan": ["free", "pro"]
+  },
+  "variants": ["off", "on"],
+  "default": "off",
+  "rules": [
+    {
+      "id": "ramp",
+      "when": {},
+      "rollout": [
+        { "variant": "off", "weight": 90 },
+        { "variant": "on", "weight": 10 }
+      ]
+    }
+  ]
+}
